@@ -1,3 +1,3 @@
 GAME_VERSION=0.3.0
-DOWNLOAD_URL=https://github.com/theren-belenos/PokemonNekanta/releases/download/0.2.8/update.zip
+DOWNLOAD_URL=https://github.com/theren-belenos/PokemonNekantaPublicPage/releases/download/0.3.0/PokemonNekanta-0.3.0.zip
 FORCE_UPDATE=false
